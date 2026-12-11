@@ -10,3 +10,4 @@ Oulico Skeletyl 커스텀 분리형 키보드 제작 과정에서 습득한 기�
 - [ZMK 분리형 키보드 매트릭스 설정](./zmk-split-matrix-config.md) — kscan, transform, split overlay 설정 방법 및 디버깅 패턴
 - [Nice!Nano 부트로더 진입법](./nicenano-bootloader.md) — UF2 모드 진입, LED 상태 해석, 납땜 불량 시 RST 패드 쇼트 방법
 - [ZMK HRM 튜닝](./zmk-hrm-tuning.md) — tapping-term/require-prior-idle-ms 의미, Shift 분리 패턴, 한영전환 간섭 해결
+- [ZMK 전원/BLE 설정](./zmk-power-ble-config.md) — 배터리 절약, BLE 지연 최소화, ZMK Studio. Skeletyl/Cygnus 공통 적용.
